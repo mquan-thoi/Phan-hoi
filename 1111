@@ -1,0 +1,22 @@
+Bạn đã hoàn thành bài tập rất tốt. Trang web hiển thị đầy đủ trên các thiết bị (mobile, tablet, desktop), và mọi thứ đều hoạt động như mong đợi.
+Media queries được sử dụng hợp lý, layout chuyển đổi mượt mà giữa các kích thước màn hình.
+Hình ảnh và nội dung đều rõ ràng, dễ đọc, và có alt text đầy đủ.
+
+Điểm mạnh:
+
+Thiết kế thân thiện với người dùng và dễ điều hướng.
+
+Bố cục responsive tốt cho mọi viewport.
+
+Màu sắc và kiểu chữ hài hòa, tạo trải nghiệm dễ chịu.
+
+Gợi ý cải thiện (nếu muốn):
+
+Bạn có thể tăng khoảng cách giữa các div ở desktop để trang bớt chật và dễ nhìn hơn.
+
+Một vài div nhỏ trên tablet có thể căn giữa hình ảnh tốt hơn để cân đối layout.
+
+Nếu muốn nâng cao, có thể thử thêm hiệu ứng nhẹ (nhưng nhớ kiểm tra prefers-reduced-motion).
+
+Kết luận:
+Trang web của bạn đã đáp ứng đầy đủ yêu cầu bài tập, và bạn xứng đáng được điểm tối đa. Rất đáng khen vì bạn đã biến ý tưởng thành sản phẩm thực tế một cách chuyên nghiệp.
